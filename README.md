@@ -1,61 +1,102 @@
 # Medieval Smithing
 
-An experimental, educational knowledge base about smithing in Europe during the Middle Ages (roughly 500–1500 CE): its tools, techniques, materials, practitioners, and economics. It is also a document collection for a local retrieval-augmented generation (RAG) learning project. The material is incomplete and may contain errors.
+An open research library dedicated to medieval metalworking in Europe (approximately 500–1500 CE).
 
-## Why this exists
+The project aims to collect, organise and preserve research material concerning medieval smithing, metallurgy, metalworking techniques, tools, materials, workshops and the people involved in the trade.
 
-Partly a plain reference for anyone curious, partly the seed document collection for a local RAG project (Ask-My-Docs). Every document is written as standalone plain Markdown so it can be chunked, embedded, and retrieved cleanly: one topic per file, no cross-file dependencies, section headings that make sense out of context.
+It also serves as the document collection for **Ask-My-Docs**, a retrieval-augmented generation (RAG) application designed to make research material searchable and accessible.
 
-## A warning
+## Project Goals
 
-These documents were initially generated with AI and have not been fully fact-checked. My own notes on smithing were compromised and kind of terrible. Treat specific claims as provisional and consult established sources for research.
+- Collect academic research, archaeological reports and historical documents.
+- Preserve source information and bibliographic references.
+- Make research material searchable through Ask-My-Docs.
+- Document medieval metalworking practices across different regions and periods.
+- Distinguish historical evidence from modern reconstructions and interpretations.
+- Build a publicly accessible resource for researchers, historical reenactors, craftspeople and anyone interested in medieval metalworking.
 
-I plan to seek permission from some researchers so that I can draw on more scientifically sound studies as the project evolves.
+## Research Scope
 
-## Contents
+The initial focus is Western and Central Europe between approximately 500 and 1500 CE.
 
-| File                            | Topic                                               |
-| ------------------------------- | --------------------------------------------------- |
-| `docs/01-overview.md`           | What smithing was, and the kinds of smiths          |
-| `docs/02-iron-and-steel.md`     | Ore, bloomery iron, and steel in the medieval world |
-| `docs/03-forge-and-tools.md`    | The forge, hearth, anvil, and hand tools            |
-| `docs/04-fire-and-heat.md`      | Fuel, fire management, and reading heat by color    |
-| `docs/05-techniques.md`         | The core forging techniques                         |
-| `docs/06-heat-treatment.md`     | Hardening, quenching, and tempering                 |
-| `docs/07-products.md`           | What smiths made, from nails to armor               |
-| `docs/08-smith-in-society.md`   | Guilds, training, status, prices, regulation        |
-| `docs/09-a-day-at-the-forge.md` | Daily rhythm and working conditions                 |
-| `docs/10-glossary.md`           | Terms, old and modern                               |
-| `docs/11-sources.md`            | Primary sources and further reading                 |
+Topics include:
 
-## Scope and honesty notes
+- Iron production and metallurgy.
+- Bloomery smelting.
+- Forges, workshops and equipment.
+- Smithing tools.
+- Forging techniques.
+- Heat treatment.
+- Weapons, armour and everyday objects.
+- Metalworking specialisations.
+- Guilds, apprenticeships and working conditions.
+- Regional and chronological differences.
 
-- Focus is Western/Central Europe. Byzantine, Islamic, and Scandinavian smithing differ and deserve their own documents.
-- "Medieval" spans a thousand years; practices changed. Where a detail is late-medieval only, the text says so.
-- Depth varies by topic. This is a living collection, not a finished encyclopedia.
+The scope may expand as the collection develops.
 
-## Academic and archaeological research
+## Document Collection
 
-### Archaeometallurgy Guidelines
+The primary objective is to collect original research material rather than produce a manually written encyclopaedia.
 
-A guide for understanding archaeological evidence of metalworking.
+Accepted material may include:
 
-https://historicengland.org.uk/images-books/publications/archaeometallurgy-guidelines-best-practice/heag003-archaeometallurgy-guidelines/
+- Academic papers.
+- Doctoral theses.
+- Archaeological reports.
+- Historical manuscripts and transcriptions.
+- Museum publications.
+- Experimental archaeology reports.
+- Scholarly books and other research publications.
 
-### Ironworking in Late Medieval Ireland – Paul Rondelez
+Documents will retain relevant bibliographic information, provenance and usage permissions.
 
-A doctoral thesis covering ironworking between approximately 1200 and 1600.
+Not all collected material can necessarily be redistributed publicly. Copyright and licensing restrictions will be respected.
 
-https://cora.ucc.ie/items/6447e817-ad34-49b4-bb8d-f225a1e324b2
+## Research Integrity
 
-## License
+Historical claims should be traceable to their sources.
 
-I do NOT provide a license for the research included in this repo. Please contact the authors for information concerning their resources.
+The project distinguishes between:
 
-### For the code:
+- Primary historical evidence.
+- Archaeological evidence.
+- Academic interpretations.
+- Experimental archaeology.
+- Modern technical explanations.
+- Unverified information.
 
-MIT
+Modern reconstructions should not automatically be treated as evidence of historical practice.
 
-### For my own notes:
+AI-generated material may be used for experimentation and development, but should not be treated as verified historical research.
 
-CC BY 4.0. Use it, adapt it, no attribution needed beyond the license terms.
+## Ask-My-Docs
+
+Ask-My-Docs is the companion RAG application.
+
+Its purpose is to retrieve relevant information from the collected research material and generate answers grounded in those sources.
+
+The long-term goal is to provide source-aware answers with references to the original publications and, where possible, specific pages or sections.
+
+## Existing Documents
+
+The initial Markdown documents are experimental seed material.
+
+They were created to test the document collection and RAG pipeline. They have not been comprehensively fact-checked and should not be considered authoritative historical references.
+
+They may contain inaccuracies and will be reviewed or replaced as the research collection develops.
+
+## Contributing
+
+Contributions of research material, bibliographic references, archaeological reports and relevant publications are welcome.
+
+If you are a researcher or author interested in contributing material or granting permission for its use in this project, please get in touch.
+
+Please include relevant licensing and usage information when contributing documents.
+
+## License and Copyright
+
+The licensing of individual research materials depends on their respective authors and publishers.
+
+No permission to redistribute copyrighted research is implied by its inclusion in the project's catalogue.
+
+Original project documentation and code will have their own licensing information.
